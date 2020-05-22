@@ -6,3 +6,14 @@ Below is a picture of the working system. As you can see, the SD card is connect
 ![Blackpill with SD](images/Blackpill411_SD.jpg)
 If you need a higher speed, you may enable 4-bit data bus (and sacrifice three more pins for SD communication).
 
+In the 1-bit mode the necessary connections are:
+* A6 - CMD - DI (MOSI)
+* B15 - CM - CLK
+* B4 - D0 - DO (MISO)
+
+An example of routing wires in the breadboard with SD-card socket is shown in the pictures below (without and with the SD-card socket, as wires are routed below the socket).
+
+![Breadboard for Blackpill with SD socket (socket not mounted)](images/not_mounted.jpg)
+
+![Breadboard for Blackpill with SD socket (socket mounted)](images/mounted.jpg)
+
